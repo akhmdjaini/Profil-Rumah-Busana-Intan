@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Katalog lengkap produk dan jasa jahit custom Rumah Busana Intan beserta estimasi pengerjaan.">
+  <title>Rumah Busana Intan — Produk &amp; Layanan | Akhmad Jaini - 2510010468 - TI 3A Non-Reg BJB</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS Eksternal Tunggal -->
+  <link rel="icon" type="image/jpeg" href="img/logo.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function () {
+      var KEY = 'rbi-theme';
+      function loadTheme() {
+        var match = (window.name || '').match(/(?:^|;)rbi-theme=(dark|light)(?:;|$)/);
+        if (match) return match[1];
+        try {
+          var saved = localStorage.getItem(KEY);
+          if (saved === 'dark' || saved === 'light') return saved;
+        } catch (e) {}
+        return null;
+      }
+      function saveTheme(theme) {
+        try { localStorage.setItem(KEY, theme); } catch (e) {}
+        var clean = (window.name || '').replace(/(?:^|;)rbi-theme=(?:dark|light)(?:;|$)/g, '');
+        window.name = (clean ? clean + ';' : '') + 'rbi-theme=' + theme;
+      }
+      var initial = loadTheme();
+      if (initial) document.documentElement.setAttribute('data-theme', initial);
+      document.addEventListener('DOMContentLoaded', function () {
+        var toggle = document.getElementById('theme-toggle');
+        if (!toggle) return;
+        toggle.addEventListener('change', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var isDark = current
+            ? current === 'dark'
+            : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var next = isDark ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          saveTheme(next);
+        });
+      });
+    })();
+  </script>
+</head>
+<body>
+  <!-- HEADER & NAVBAR FIXED -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <img src="img/logo.jpeg" alt="Logo Rumah Busana Intan" class="brand-logo" width="36" height="48">
+        <span class="brand-name">Rumah Busana Intan</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Buka atau tutup menu navigasi">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="produk.html" class="nav-link active" aria-current="page">Produk</a></li>
+          <li><a href="kontak.html" class="nav-link">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <!-- Tombol Dark / Light Mode CSS-Only -->
+      <input type="checkbox" id="theme-toggle" class="theme-toggle" aria-label="Ganti mode tampilan gelap atau terang">
+      <label for="theme-toggle" class="theme-toggle-label" title="Ganti Mode Gelap / Terang">
+        <span class="theme-icon-dark" aria-hidden="true">&#9790;</span>
+        <span class="theme-icon-light" aria-hidden="true">&#9728;</span>
+        <span class="theme-label-dark">Gelap</span>
+        <span class="theme-label-light">Terang</span>
+      </label>
+    </div>
+  </header>
+
+  <!-- KONTEN UTAMA -->
+  <main>
+    <!-- HEADER HALAMAN -->
+    <section class="page-banner" aria-labelledby="judul-halaman-produk">
+      <div class="container">
+        <p class="hero-eyebrow">Katalog Resmi <time datetime="2026">2026</time></p>
+        <h1 id="judul-halaman-produk">Katalog Produk &amp; Jasa Jahit</h1>
+        <p class="section-desc">
+          Pilih layanan yang sesuai dengan kebutuhan busana Anda. Seluruh harga mencakup konsultasi model dan sesi fitting.
+        </p>
+      </div>
+    </section>
+
+    <!-- SUBHEADER KATEGORI STICKY (Nilai Plus: position: sticky) -->
+    <nav class="sticky-bar" aria-label="Filter Lompatan Kategori Produk">
+      <div class="container sticky-bar-inner">
+        <span class="sticky-label">Kategori:</span>
+        <ul class="sticky-links">
+          <li><a href="#kategori-pesta">Busana Pesta &amp; Muslimah</a></li>
+          <li><a href="#kategori-formal">Wastra &amp; Seragam</a></li>
+          <li><a href="#kategori-permak">Bridesmaid &amp; Permak</a></li>
+          <li><a href="#alur-pemesanan">Alur Pemesanan</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- KATEGORI 1: BUSANA PESTA & MUSLIMAH -->
+    <section id="kategori-pesta" class="section" aria-labelledby="heading-pesta">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Kategori 01</p>
+          <h2 id="heading-pesta">Busana Pesta &amp; Muslimah</h2>
+        </div>
+
+        <div class="card-grid card-grid-two">
+          <article id="kebaya-modern" class="card">
+            <figure class="card-media">
+              <img src="img/kebaya-modern.jpg" alt="Detail Kebaya Modern Custom Rumah Busana Intan" width="400" height="400" loading="lazy" decoding="async">
+              <figcaption>Estimasi pengerjaan: 10–14 hari kerja</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3 class="card-title">Kebaya Modern Custom</h3>
+              <p class="card-text">
+                Dirancang khusus sesuai bentuk tubuh menggunakan kain brokat, tile mutiara, atau organza dengan dalaman satin adem.
+              </p>
+              <ul class="spec-list">
+                <li>Termasuk bustier/furing senada dan 1x sesi fitting</li>
+                <li>Opsional penambahan payet jepang manual di kerah &amp; manset</li>
+                <li>Cocok untuk wisuda, lamaran, dan resepsi</li>
+              </ul>
+              <p class="card-price">Mulai Rp 650.000</p>
+              <div class="card-footer">
+                <a href="kontak.html#form-kontak" class="btn btn-primary">Pesan Kebaya</a>
+              </div>
+            </div>
+          </article>
+
+          <article id="gamis-elegan" class="card">
+            <figure class="card-media">
+              <img src="img/gamis-elegan.jpg" alt="Detail Gamis dan Abaya Elegan Rumah Busana Intan" width="400" height="400" loading="lazy" decoding="async">
+              <figcaption>Estimasi pengerjaan: 5–7 hari kerja</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3 class="card-title">Gamis &amp; Abaya Elegan</h3>
+              <p class="card-text">
+                Gamis syar'i dan abaya modern dengan resleting depan (busui-friendly) serta manset wudhu yang praktis.
+              </p>
+              <ul class="spec-list">
+                <li>Pilihan potongan A-line, umbrella, atau abaya lurus</li>
+                <li>Saku samping tersembunyi di sisi kanan</li>
+                <li>Tersedia opsi paket serasi pasangan atau keluarga</li>
+              </ul>
+              <p class="card-price">Mulai Rp 420.000</p>
+              <div class="card-footer">
+                <a href="kontak.html#form-kontak" class="btn btn-primary">Pesan Gamis</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KATEGORI 2: WASTRA & SERAGAM -->
+    <section id="kategori-formal" class="section section-alt" aria-labelledby="heading-formal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Kategori 02</p>
+          <h2 id="heading-formal">Wastra Daerah &amp; Seragam Instansi</h2>
+        </div>
+
+        <div class="card-grid card-grid-two">
+          <article id="tenun-sasirangan" class="card">
+            <figure class="card-media">
+              <img src="img/tenun-sasirangan.jpg" alt="Detail Jahit Tenun dan Sasirangan Custom" width="400" height="400" loading="lazy" decoding="async">
+              <figcaption>Estimasi pengerjaan: 5–7 hari kerja</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3 class="card-title">Tenun &amp; Sasirangan Custom</h3>
+              <p class="card-text">
+                Pemotongan motif simetris (<em>sanggit</em>) agar corak sasirangan dan tenun tampak menyatu elegan di bagian depan.
+              </p>
+              <ul class="spec-list">
+                <li>Lapisan trikot atau furing katun hero yang menyerap keringat</li>
+                <li>Model kemeja pria lengan panjang/pendek, tunik, atau dress</li>
+                <li>Bisa membawa kain sendiri maupun memilih koleksi butik</li>
+              </ul>
+              <p class="card-price">Mulai Rp 350.000</p>
+              <div class="card-footer">
+                <a href="kontak.html#form-kontak" class="btn btn-primary">Pesan Sasirangan</a>
+              </div>
+            </div>
+          </article>
+
+          <article id="seragam-instansi" class="card">
+            <figure class="card-media">
+              <img src="img/seragam-instansi.jpg" alt="Detail Seragam Kantor dan Komunitas" width="400" height="400" loading="lazy" decoding="async">
+              <figcaption>Estimasi pengerjaan: 10–14 hari kerja (rombongan)</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3 class="card-title">Seragam Kantor &amp; Instansi</h3>
+              <p class="card-text">
+                Melayani pemesanan seragam kantor, guru, sanggar seni, hingga komunitas dengan kualitas jahitan seragam.
+              </p>
+              <ul class="spec-list">
+                <li>Tersedia ukuran standar S–XXXL atau ukur perorangan</li>
+                <li>Harga khusus untuk pemesanan minimal 10 set</li>
+                <li>Opsional bordir nama dan logo instansi</li>
+              </ul>
+              <p class="card-price">Mulai Rp 275.000 / set</p>
+              <div class="card-footer">
+                <a href="kontak.html#form-kontak" class="btn btn-primary">Ajukan Penawaran</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KATEGORI 3: BRIDESMAID & PERMAK -->
+    <section id="kategori-permak" class="section" aria-labelledby="heading-permak">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Kategori 03</p>
+          <h2 id="heading-permak">Paket Bridesmaid &amp; Permak Busana</h2>
+        </div>
+
+        <div class="card-grid card-grid-two">
+          <article id="busana-bridesmaid" class="card">
+            <figure class="card-media">
+              <img src="img/busana-bridesmaid.jpg" alt="Detail Paket Busana Bridesmaid" width="400" height="400" loading="lazy" decoding="async">
+              <figcaption>Estimasi pengerjaan: 7–12 hari kerja</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3 class="card-title">Paket Busana Bridesmaid</h3>
+              <p class="card-text">
+                Solusi praktis untuk seragam pendamping pengantin dan keluarga inti dengan variasi model tiap anggota.
+              </p>
+              <ul class="spec-list">
+                <li>Minimal pemesanan 4 potong untuk mendapatkan tarif paket</li>
+                <li>Label nama pada tiap gantungan saat serah terima</li>
+                <li>Konsultasi kombinasi model gratis</li>
+              </ul>
+              <p class="card-price">Mulai Rp 320.000 / potong</p>
+              <div class="card-footer">
+                <a href="kontak.html#form-kontak" class="btn btn-primary">Pesan Paket</a>
+              </div>
+            </div>
+          </article>
+
+          <article id="jasa-permak" class="card">
+            <figure class="card-media">
+              <img src="img/jasa-permak.svg" alt="Detail Jasa Permak dan Modifikasi Busana" width="400" height="400" loading="lazy" decoding="async">
+              <figcaption>Estimasi pengerjaan: 1–3 hari kerja</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3 class="card-title">Jasa Permak &amp; Modifikasi</h3>
+              <p class="card-text">
+                Perbaikan cepat dan rapi untuk membuat pakaian favorit Anda kembali pas dan nyaman dikenakan.
+              </p>
+              <ul class="spec-list">
+                <li>Potong panjang celana, rok, gamis, dan lengan kemeja</li>
+                <li>Kecilkan pinggang atau ganti resleting Jepang/besi</li>
+                <li>Layanan ekspres 24 jam sesuai ketersediaan antrean</li>
+              </ul>
+              <p class="card-price">Mulai Rp 35.000</p>
+              <div class="card-footer">
+                <a href="kontak.html#form-kontak" class="btn btn-primary">Jadwalkan Permak</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALUR PEMESANAN (Ordered List Semantik) -->
+    <section id="alur-pemesanan" class="section section-alt" aria-labelledby="judul-alur">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Mudah &amp; Terstruktur</p>
+          <h2 id="judul-alur">Alur Pemesanan Jahit Custom</h2>
+        </div>
+
+        <ol class="steps-list">
+          <li>
+            <strong>Konsultasi &amp; Pemilihan Model:</strong> Kirim referensi model atau diskusikan langsung bersama tim kami melalui halaman <a href="kontak.html">Kontak</a>.
+          </li>
+          <li>
+            <strong>Pengukuran &amp; Penentuan Jadwal:</strong> Pengukuran tubuh dilakukan di butik pada jam operasional (<time datetime="09:00">09.00</time>–<time datetime="17:00">17.00</time> WITA).
+          </li>
+          <li>
+            <strong>Proses Pemotongan &amp; Penjahitan:</strong> Busana dikerjakan sesuai spesifikasi bahan dan tenggat yang disepakati.
+          </li>
+          <li>
+            <strong>Fitting &amp; Serah Terima:</strong> Pelanggan mencoba busana sebelum dibawa pulang; revisi minor langsung ditangani tanpa biaya tambahan.
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER WAJIB -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Rumah Busana Intan</strong>
+        <p>Butik &amp; Jasa Jahit Custom • Kabupaten Tanah Bumbu, Kalimantan Selatan</p>
+      </div>
+      <div class="footer-identity">
+        <p>Disusun oleh: <strong>Akhmad Jaini</strong> | NPM: <strong>2510010468</strong> | Kelas: <strong>TI 3A Non-Reg BJB</strong></p>
+        <p class="copyright">&copy; <time datetime="2026">2026</time> Rumah Busana Intan. Seluruh hak cipta dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

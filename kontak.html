@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hubungi Rumah Busana Intan untuk konsultasi jahit custom, lihat daftar harga layanan, dan lokasi butik.">
+  <title>Rumah Busana Intan — Kontak &amp; Daftar Layanan | Akhmad Jaini - 2510010468 - TI 3A Non-Reg BJB</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS Eksternal Tunggal -->
+  <link rel="icon" type="image/jpeg" href="img/logo.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function () {
+      var KEY = 'rbi-theme';
+      function loadTheme() {
+        var match = (window.name || '').match(/(?:^|;)rbi-theme=(dark|light)(?:;|$)/);
+        if (match) return match[1];
+        try {
+          var saved = localStorage.getItem(KEY);
+          if (saved === 'dark' || saved === 'light') return saved;
+        } catch (e) {}
+        return null;
+      }
+      function saveTheme(theme) {
+        try { localStorage.setItem(KEY, theme); } catch (e) {}
+        var clean = (window.name || '').replace(/(?:^|;)rbi-theme=(?:dark|light)(?:;|$)/g, '');
+        window.name = (clean ? clean + ';' : '') + 'rbi-theme=' + theme;
+      }
+      var initial = loadTheme();
+      if (initial) document.documentElement.setAttribute('data-theme', initial);
+      document.addEventListener('DOMContentLoaded', function () {
+        var toggle = document.getElementById('theme-toggle');
+        if (!toggle) return;
+        toggle.addEventListener('change', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var isDark = current
+            ? current === 'dark'
+            : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var next = isDark ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          saveTheme(next);
+        });
+      });
+    })();
+  </script>
+</head>
+<body>
+  <!-- HEADER & NAVBAR FIXED -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <img src="img/logo.jpeg" alt="Logo Rumah Busana Intan" class="brand-logo" width="36" height="48">
+        <span class="brand-name">Rumah Busana Intan</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Buka atau tutup menu navigasi">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="produk.html" class="nav-link">Produk</a></li>
+          <li><a href="kontak.html" class="nav-link active" aria-current="page">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <!-- Tombol Dark / Light Mode CSS-Only -->
+      <input type="checkbox" id="theme-toggle" class="theme-toggle" aria-label="Ganti mode tampilan gelap atau terang">
+      <label for="theme-toggle" class="theme-toggle-label" title="Ganti Mode Gelap / Terang">
+        <span class="theme-icon-dark" aria-hidden="true">&#9790;</span>
+        <span class="theme-icon-light" aria-hidden="true">&#9728;</span>
+        <span class="theme-label-dark">Gelap</span>
+        <span class="theme-label-light">Terang</span>
+      </label>
+    </div>
+  </header>
+
+  <!-- KONTEN UTAMA -->
+  <main>
+    <!-- HEADER HALAMAN -->
+    <section class="page-banner" aria-labelledby="judul-halaman-kontak">
+      <div class="container">
+        <p class="hero-eyebrow">Layanan Pelanggan</p>
+        <h1 id="judul-halaman-kontak">Hubungi Rumah Busana Intan</h1>
+        <p class="section-desc">
+          Kirimkan detail kebutuhan busana Anda melalui formulir di bawah ini, atau periksa daftar tarif layanan dan lokasi butik kami.
+        </p>
+      </div>
+    </section>
+
+    <!-- SUBHEADER STICKY -->
+    <nav class="sticky-bar" aria-label="Navigasi Cepat Halaman Kontak">
+      <div class="container sticky-bar-inner">
+        <span class="sticky-label">Bagian Kontak:</span>
+        <ul class="sticky-links">
+          <li><a href="#form-kontak">Formulir Pesan</a></li>
+          <li><a href="#daftar-layanan">Tabel Harga Layanan</a></li>
+          <li><a href="#lokasi-butik">Peta Lokasi</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- SECTION FORMULIR KONTAK & INFO BUTIK -->
+    <section id="form-kontak" class="section" aria-labelledby="judul-form">
+      <div class="container contact-layout">
+        <!-- Formulir Kontak Lengkap (fieldset + legend + label + submit + reset) -->
+        <div class="contact-form-wrap">
+          <h2 id="judul-form">Formulir Konsultasi &amp; Pemesanan</h2>
+          <form action="#terkirim" method="get" class="contact-form">
+            <fieldset>
+              <legend>Data Pemesan &amp; Detail Kebutuhan</legend>
+
+              <div class="form-group">
+                <label for="nama">Nama Lengkap <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="nama"
+                  name="nama"
+                  placeholder="Contoh: Siti Rahmawati"
+                  required
+                  autocomplete="name"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="email">Alamat Email <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="nama@email.com"
+                  required
+                  autocomplete="email"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="subjek">Subjek Layanan</label>
+                <select id="subjek" name="subjek">
+                  <option value="kebaya">Pemesanan Kebaya Modern Custom</option>
+                  <option value="gamis">Pemesanan Gamis &amp; Abaya Elegan</option>
+                  <option value="sasirangan">Jahit Batik / Sasirangan Custom</option>
+                  <option value="seragam">Penawaran Seragam Kantor / Instansi</option>
+                  <option value="bridesmaid">Paket Busana Bridesmaid</option>
+                  <option value="permak">Layanan Permak &amp; Modifikasi</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="pesan">Pesan / Detail Ukuran &amp; Jadwal Acara</label>
+                <textarea
+                  id="pesan"
+                  name="pesan"
+                  rows="5"
+                  placeholder="Tuliskan jumlah potongan, jenis kain, perkiraan tanggal acara, atau pertanyaan lainnya..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                <button type="reset" class="btn btn-secondary">Reset Formulir</button>
+              </div>
+              <p id="terkirim" class="form-status">
+                Terima kasih! Data formulir telah tervalidasi. Untuk konsultasi langsung, silakan hubungi
+                <a href="https://wa.me/6281257045950" target="_blank" rel="noopener noreferrer">WhatsApp 0812-5704-5950</a>.
+              </p>
+            </fieldset>
+          </form>
+        </div>
+
+        <!-- Informasi Kontak Langsung -->
+        <aside class="contact-info-card" aria-labelledby="judul-info-butik">
+          <h2 id="judul-info-butik">Informasi Butik</h2>
+          <address class="butik-address">
+            <p><strong>Rumah Busana Intan</strong></p>
+            <p>Kabupaten Tanah Bumbu, Kalimantan Selatan 72211</p>
+            <p>WhatsApp: <a href="https://wa.me/6281257045950" target="_blank" rel="noopener noreferrer">0812-5704-5950</a></p>
+            <p>Telepon: <a href="tel:+6281257045950">+62 812-5704-5950</a></p>
+            <p>Email: <a href="mailto:halo@rumahbusanaintan.id">halo@rumahbusanaintan.id</a></p>
+          </address>
+
+          <h3>Jam Operasional</h3>
+          <ul class="hours-list">
+            <li><span>Senin – Jumat</span> <time datetime="09:00">09.00</time> – <time datetime="17:00">17.00</time> WITA</li>
+            <li><span>Sabtu</span> <time datetime="09:00">09.00</time> – <time datetime="15:00">15.00</time> WITA</li>
+            <li><span>Minggu &amp; Hari Libur</span> Tutup (Khusus Janji Temu)</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION TABEL DAFTAR LAYANAN (thead, tbody, caption, rowspan & colspan) -->
+    <section id="daftar-layanan" class="section section-alt" aria-labelledby="judul-tabel">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Transparansi Biaya</p>
+          <h2 id="judul-tabel">Tabel Daftar Layanan &amp; Paket</h2>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="service-table">
+            <caption>Daftar Tarif Jasa Jahit &amp; Estimasi Durasi Pengerjaan Rumah Busana Intan (<time datetime="2026">2026</time>)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Kategori</th>
+                <th scope="col">Nama Layanan / Paket</th>
+                <th scope="col">Harga Mulai</th>
+                <th scope="col">Estimasi Durasi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" rowspan="2">Busana Pesta &amp; Muslimah</th>
+                <td>Kebaya Modern Custom (Furing + Fitting)</td>
+                <td>Rp 650.000</td>
+                <td>10 – 14 Hari Kerja</td>
+              </tr>
+              <tr>
+                <td>Gamis &amp; Abaya Elegan Custom</td>
+                <td>Rp 420.000</td>
+                <td>5 – 7 Hari Kerja</td>
+              </tr>
+              <tr>
+                <th scope="row" rowspan="2">Wastra &amp; Rombongan</th>
+                <td>Kemeja / Dress Batik &amp; Sasirangan (Furing)</td>
+                <td>Rp 350.000</td>
+                <td>5 – 7 Hari Kerja</td>
+              </tr>
+              <tr>
+                <td>Seragam Kantor / Paket Bridesmaid (Min. 4–10 pcs)</td>
+                <td>Rp 275.000 / set</td>
+                <td>10 – 14 Hari Kerja</td>
+              </tr>
+              <tr>
+                <th scope="row">Perawatan Busana</th>
+                <td>Jasa Permak, Potong Panjang &amp; Ganti Resleting</td>
+                <td>Rp 35.000</td>
+                <td>1 – 3 Hari Kerja</td>
+              </tr>
+              <tr class="table-note-row">
+                <td colspan="4">
+                  <strong>Catatan:</strong> Harga dapat menyesuaikan tingkat kerumitan model, payet manual, atau bahan dari butik. Pemesanan rombongan &ge;10 set mendapatkan potongan 10%.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION PETA LOKASI (Google Maps Embed via iframe) -->
+    <section id="lokasi-butik" class="section" aria-labelledby="judul-lokasi">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Kunjungi Workshop Kami</p>
+          <h2 id="judul-lokasi">Lokasi Rumah Busana Intan</h2>
+        </div>
+
+        <figure class="map-figure">
+          <div class="map-container">
+            <iframe
+              title="Peta Lokasi Rumah Busana Intan di Kabupaten Tanah Bumbu, Kalimantan Selatan"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d995.6771670239489!2d115.9899696706927!3d-3.4209739053328376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2de8b5005bbb0a0b%3A0xecb3391af803c47b!2sRumah%20Busana%20Intan!5e0!3m2!1sid!2sid!4v1795855214207!5m2!1sid!2sid"
+              width="600"
+              height="450"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <figcaption>
+            Area layanan &amp; workshop Rumah Busana Intan — Kabupaten Tanah Bumbu, Kalimantan Selatan.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER WAJIB -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Rumah Busana Intan</strong>
+        <p>Butik &amp; Jasa Jahit Custom • Kabupaten Tanah Bumbu, Kalimantan Selatan</p>
+      </div>
+      <div class="footer-identity">
+        <p>Disusun oleh: <strong>Akhmad Jaini</strong> | NPM: <strong>2510010468</strong> | Kelas: <strong>TI 3A Non-Reg BJB</strong></p>
+        <p class="copyright">&copy; <time datetime="2026">2026</time> Rumah Busana Intan. Seluruh hak cipta dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
